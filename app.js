@@ -827,12 +827,6 @@ function showVerb(verb) {
   header.className = "verb-header";
   let headerHTML = `<h2>${getVerbDisplayName(verb)}</h2><span class="meaning">${data.meaning}</span>`;
   
-  // Add voice badge if available
-  if (data.voice) {
-    const voiceBadge = data.voice === 'Active' ? 'Ενεργητική' : 'Παθητική';
-    headerHTML += `<span class="voice-badge ${data.voice.toLowerCase()}">${voiceBadge}</span>`;
-  }
-  
   header.innerHTML = headerHTML;
   result.appendChild(header);
 
