@@ -1,0 +1,1082 @@
+{
+  "date": "2026-09-21",
+  "license": "CC BY-SA 4.0",
+  "source": "Wiktionary contributors via Kaikki; supplemental checks listed per entry.",
+  "method": "Common forms selected from tagged source tables; exceptions reviewed explicitly. Compound tenses assembled from attested forms using θα, να, έχω and είχα. A dash means no selected form. Not exhaustive variant coverage.",
+  "verbs": [
+    {
+      "word": "εννοώ",
+      "meaning": "to mean",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B5%CE%BD%CE%BD%CE%BF%CF%8E#Greek"
+        }
+      ],
+      "present": [
+        "εννοώ",
+        "εννοείς",
+        "εννοεί",
+        "εννοούμε",
+        "εννοείτε",
+        "εννοούν"
+      ],
+      "dependent": [
+        "εννοήσω",
+        "εννοήσεις",
+        "εννοήσει",
+        "εννοήσουμε",
+        "εννοήσετε",
+        "εννοήσουν"
+      ],
+      "imperfect": [
+        "εννοούσα",
+        "εννοούσες",
+        "εννοούσε",
+        "εννοούσαμε",
+        "εννοούσατε",
+        "εννοούσαν"
+      ],
+      "past": [
+        "εννόησα",
+        "εννόησες",
+        "εννόησε",
+        "εννοήσαμε",
+        "εννοήσατε",
+        "εννόησαν"
+      ],
+      "simpleImperative": [
+        "εννόησε",
+        "εννοήστε"
+      ],
+      "contImperative": [
+        "—",
+        "εννοείτε"
+      ],
+      "participle": "εννοώντας"
+    },
+    {
+      "word": "υποθέτω",
+      "meaning": "to suppose, to assume",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://el.wiktionary.org/wiki/%CF%85%CF%80%CE%BF%CE%B8%CE%AD%CF%84%CF%89"
+        }
+      ],
+      "present": [
+        "υποθέτω",
+        "υποθέτεις",
+        "υποθέτει",
+        "υποθέτουμε",
+        "υποθέτετε",
+        "υποθέτουν"
+      ],
+      "dependent": [
+        "υποθέσω",
+        "υποθέσεις",
+        "υποθέσει",
+        "υποθέσουμε",
+        "υποθέσετε",
+        "υποθέσουν"
+      ],
+      "imperfect": [
+        "υπέθετα",
+        "υπέθετες",
+        "υπέθετε",
+        "υποθέταμε",
+        "υποθέτατε",
+        "υπέθεταν"
+      ],
+      "past": [
+        "υπέθεσα",
+        "υπέθεσες",
+        "υπέθεσε",
+        "υποθέσαμε",
+        "υποθέσατε",
+        "υπέθεσαν"
+      ],
+      "simpleImperative": [
+        "υπέθεσε",
+        "υποθέστε"
+      ],
+      "contImperative": [
+        "υπέθετε",
+        "υποθέτετε"
+      ],
+      "participle": "υποθέτοντας",
+      "review": "Full paradigm checked against Greek Wiktionary; English extract has no table."
+    },
+    {
+      "word": "αναρωτιέμαι",
+      "meaning": "to wonder",
+      "voice": "Passive",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B1%CE%BD%CE%B1%CF%81%CF%89%CF%84%CE%B9%CE%AD%CE%BC%CE%B1%CE%B9#Greek"
+        }
+      ],
+      "present": [
+        "αναρωτιέμαι",
+        "αναρωτιέσαι",
+        "αναρωτιέται",
+        "αναρωτιόμαστε",
+        "αναρωτιέστε",
+        "αναρωτιούνται"
+      ],
+      "dependent": [
+        "αναρωτηθώ",
+        "αναρωτηθείς",
+        "αναρωτηθεί",
+        "αναρωτηθούμε",
+        "αναρωτηθείτε",
+        "αναρωτηθούν"
+      ],
+      "imperfect": [
+        "αναρωτιόμουν",
+        "αναρωτιόσουν",
+        "αναρωτιόταν",
+        "αναρωτιόμασταν",
+        "αναρωτιόσασταν",
+        "αναρωτιόνταν"
+      ],
+      "past": [
+        "αναρωτήθηκα",
+        "αναρωτήθηκες",
+        "αναρωτήθηκε",
+        "αναρωτηθήκαμε",
+        "αναρωτηθήκατε",
+        "αναρωτήθηκαν"
+      ],
+      "simpleImperative": [
+        "αναρωτήσου",
+        "αναρωτηθείτε"
+      ],
+      "contImperative": [
+        "—",
+        "αναρωτιέστε"
+      ],
+      "participle": "—"
+    },
+    {
+      "word": "ανησυχώ",
+      "meaning": "to worry",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B1%CE%BD%CE%B7%CF%83%CF%85%CF%87%CF%8E#Greek"
+        }
+      ],
+      "present": [
+        "ανησυχώ",
+        "ανησυχείς",
+        "ανησυχεί",
+        "ανησυχούμε",
+        "ανησυχείτε",
+        "ανησυχούν"
+      ],
+      "dependent": [
+        "ανησυχήσω",
+        "ανησυχήσεις",
+        "ανησυχήσει",
+        "ανησυχήσουμε",
+        "ανησυχήσετε",
+        "ανησυχήσουν"
+      ],
+      "imperfect": [
+        "ανησυχούσα",
+        "ανησυχούσες",
+        "ανησυχούσε",
+        "ανησυχούσαμε",
+        "ανησυχούσατε",
+        "ανησυχούσαν"
+      ],
+      "past": [
+        "ανησύχησα",
+        "ανησύχησες",
+        "ανησύχησε",
+        "ανησυχήσαμε",
+        "ανησυχήσατε",
+        "ανησύχησαν"
+      ],
+      "simpleImperative": [
+        "ανησύχησε",
+        "ανησυχήστε"
+      ],
+      "contImperative": [
+        "—",
+        "ανησυχείτε"
+      ],
+      "participle": "ανησυχώντας"
+    },
+    {
+      "word": "προτείνω",
+      "meaning": "to suggest, to propose",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%AF%CE%BD%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "προτείνω",
+        "προτείνεις",
+        "προτείνει",
+        "προτείνουμε",
+        "προτείνετε",
+        "προτείνουν"
+      ],
+      "dependent": [
+        "προτείνω",
+        "προτείνεις",
+        "προτείνει",
+        "προτείνουμε",
+        "προτείνετε",
+        "προτείνουν"
+      ],
+      "imperfect": [
+        "πρότεινα",
+        "πρότεινες",
+        "πρότεινε",
+        "προτείναμε",
+        "προτείνατε",
+        "πρότειναν"
+      ],
+      "past": [
+        "πρότεινα",
+        "πρότεινες",
+        "πρότεινε",
+        "προτείναμε",
+        "προτείνατε",
+        "πρότειναν"
+      ],
+      "simpleImperative": [
+        "πρότεινε",
+        "προτείνετε"
+      ],
+      "contImperative": [
+        "πρότεινε",
+        "προτείνετε"
+      ],
+      "participle": "προτείνοντας"
+    },
+    {
+      "word": "παρακαλώ",
+      "meaning": "to request, to plead",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%B1%CE%BB%CF%8E#Greek"
+        }
+      ],
+      "present": [
+        "παρακαλώ",
+        "παρακαλάς",
+        "παρακαλά",
+        "παρακαλάμε",
+        "παρακαλάτε",
+        "παρακαλούν"
+      ],
+      "dependent": [
+        "παρακαλέσω",
+        "παρακαλέσεις",
+        "παρακαλέσει",
+        "παρακαλέσουμε",
+        "παρακαλέσετε",
+        "παρακαλέσουν"
+      ],
+      "imperfect": [
+        "παρακαλούσα",
+        "παρακαλούσες",
+        "παρακαλούσε",
+        "παρακαλούσαμε",
+        "παρακαλούσατε",
+        "παρακαλούσαν"
+      ],
+      "past": [
+        "παρακάλεσα",
+        "παρακάλεσες",
+        "παρακάλεσε",
+        "παρακαλέσαμε",
+        "παρακαλέσατε",
+        "παρακάλεσαν"
+      ],
+      "simpleImperative": [
+        "παρακάλεσε",
+        "παρακαλέστε"
+      ],
+      "contImperative": [
+        "παρακάλα",
+        "παρακαλάτε"
+      ],
+      "participle": "παρακαλώντας",
+      "aliases": [
+        "παρακαλάω"
+      ],
+      "review": "Selected everyday A1 conjugation with contracted headword."
+    },
+    {
+      "word": "λατρεύω",
+      "meaning": "to adore, to worship",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%BB%CE%B1%CF%84%CF%81%CE%B5%CF%8D%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "λατρεύω",
+        "λατρεύεις",
+        "λατρεύει",
+        "λατρεύουμε",
+        "λατρεύετε",
+        "λατρεύουν"
+      ],
+      "dependent": [
+        "λατρέψω",
+        "λατρέψεις",
+        "λατρέψει",
+        "λατρέψουμε",
+        "λατρέψετε",
+        "λατρέψουν"
+      ],
+      "imperfect": [
+        "λάτρευα",
+        "λάτρευες",
+        "λάτρευε",
+        "λατρεύαμε",
+        "λατρεύατε",
+        "λάτρευαν"
+      ],
+      "past": [
+        "λάτρεψα",
+        "λάτρεψες",
+        "λάτρεψε",
+        "λατρέψαμε",
+        "λατρέψατε",
+        "λάτρεψαν"
+      ],
+      "simpleImperative": [
+        "λάτρεψε",
+        "λατρέψτε"
+      ],
+      "contImperative": [
+        "λάτρευε",
+        "λατρεύετε"
+      ],
+      "participle": "λατρεύοντας"
+    },
+    {
+      "word": "υπάρχω",
+      "meaning": "to exist",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%85%CF%80%CE%AC%CF%81%CF%87%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "υπάρχω",
+        "υπάρχεις",
+        "υπάρχει",
+        "υπάρχουμε",
+        "υπάρχετε",
+        "υπάρχουν"
+      ],
+      "dependent": [
+        "υπάρξω",
+        "υπάρξεις",
+        "υπάρξει",
+        "υπάρξουμε",
+        "υπάρξετε",
+        "υπάρξουν"
+      ],
+      "imperfect": [
+        "υπήρχα",
+        "υπήρχες",
+        "υπήρχε",
+        "υπάρχαμε",
+        "υπάρχατε",
+        "υπήρχαν"
+      ],
+      "past": [
+        "υπήρξα",
+        "υπήρξες",
+        "υπήρξε",
+        "υπάρξαμε",
+        "υπάρξατε",
+        "υπήρξαν"
+      ],
+      "simpleImperative": [
+        "—",
+        "υπάρξτε"
+      ],
+      "contImperative": [
+        "—",
+        "υπάρχετε"
+      ],
+      "participle": "υπάρχοντας"
+    },
+    {
+      "word": "επιτρέπω",
+      "meaning": "to allow, to permit",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B5%CF%80%CE%B9%CF%84%CF%81%CE%AD%CF%80%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "επιτρέπω",
+        "επιτρέπεις",
+        "επιτρέπει",
+        "επιτρέπουμε",
+        "επιτρέπετε",
+        "επιτρέπουν"
+      ],
+      "dependent": [
+        "επιτρέψω",
+        "επιτρέψεις",
+        "επιτρέψει",
+        "επιτρέψουμε",
+        "επιτρέψετε",
+        "επιτρέψουν"
+      ],
+      "imperfect": [
+        "επέτρεπα",
+        "επέτρεπες",
+        "επέτρεπε",
+        "επιτρέπαμε",
+        "επιτρέπατε",
+        "επέτρεπαν"
+      ],
+      "past": [
+        "επέτρεψα",
+        "επέτρεψες",
+        "επέτρεψε",
+        "επιτρέψαμε",
+        "επιτρέψατε",
+        "επέτρεψαν"
+      ],
+      "simpleImperative": [
+        "επίτρεψε",
+        "επιτρέψτε"
+      ],
+      "contImperative": [
+        "επίτρεπε",
+        "επιτρέπετε"
+      ],
+      "participle": "επιτρέποντας"
+    },
+    {
+      "word": "συμβαίνει",
+      "meaning": "to happen, to occur",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%83%CF%85%CE%BC%CE%B2%CE%B1%CE%AF%CE%BD%CE%B5%CE%B9#Greek"
+        },
+        {
+          "label": "Greek Wiktionary contributors",
+          "url": "https://el.wiktionary.org/wiki/%CF%83%CF%85%CE%BC%CE%B2%CE%B1%CE%AF%CE%BD%CE%B5%CE%B9"
+        },
+        {
+          "label": "Elon.io — paradigm cross-check",
+          "url": "https://elon.io/grammar/greek/verbs/reference/symvainei"
+        }
+      ],
+      "present": [
+        "—",
+        "—",
+        "συμβαίνει",
+        "—",
+        "—",
+        "συμβαίνουν"
+      ],
+      "dependent": [
+        "—",
+        "—",
+        "συμβεί",
+        "—",
+        "—",
+        "συμβούν"
+      ],
+      "imperfect": [
+        "—",
+        "—",
+        "συνέβαινε",
+        "—",
+        "—",
+        "συνέβαιναν"
+      ],
+      "past": [
+        "—",
+        "—",
+        "συνέβη",
+        "—",
+        "—",
+        "συνέβησαν"
+      ],
+      "simpleImperative": [
+        "—",
+        "—"
+      ],
+      "contImperative": [
+        "—",
+        "—"
+      ],
+      "participle": "—",
+      "aliases": [
+        "συμβαίνω"
+      ],
+      "note": "Used in the third person: συμβαίνει (it happens), συμβαίνουν (they happen). Dashes mark unavailable forms.",
+      "review": "Modern Greek headword is συμβαίνει; συμβαίνω retained only as search alias. Only third-person forms populated."
+    },
+    {
+      "word": "αξίζω",
+      "meaning": "to be worth, to deserve",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B1%CE%BE%CE%AF%CE%B6%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "αξίζω",
+        "αξίζεις",
+        "αξίζει",
+        "αξίζουμε",
+        "αξίζετε",
+        "αξίζουν"
+      ],
+      "dependent": [
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      "imperfect": [
+        "άξιζα",
+        "άξιζες",
+        "άξιζε",
+        "αξίζαμε",
+        "αξίζατε",
+        "άξιζαν"
+      ],
+      "past": [
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      "simpleImperative": [
+        "—",
+        "—"
+      ],
+      "contImperative": [
+        "άξιζε",
+        "αξίζετε"
+      ],
+      "participle": "αξίζοντας",
+      "note": "This verb uses imperfective forms. No separate aorist or perfect forms are shown; use άξιζα for the past and θα αξίζω for the future.",
+      "review": "Defective paradigm confirmed in English Wiktionary: no aorist or perfect stem generated."
+    },
+    {
+      "word": "απολογούμαι",
+      "meaning": "to defend oneself, to justify oneself, to apologize",
+      "voice": "Passive",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%BF%CF%8D%CE%BC%CE%B1%CE%B9#Greek"
+        }
+      ],
+      "present": [
+        "απολογούμαι",
+        "απολογείσαι",
+        "απολογείται",
+        "απολογούμαστε",
+        "απολογείστε",
+        "απολογούνται"
+      ],
+      "dependent": [
+        "απολογηθώ",
+        "απολογηθείς",
+        "απολογηθεί",
+        "απολογηθούμε",
+        "απολογηθείτε",
+        "απολογηθούν"
+      ],
+      "imperfect": [
+        "απολογιόμουν",
+        "απολογιόσουν",
+        "απολογιόταν",
+        "απολογιόμασταν",
+        "απολογιόσασταν",
+        "απολογιούνταν"
+      ],
+      "past": [
+        "απολογήθηκα",
+        "απολογήθηκες",
+        "απολογήθηκε",
+        "απολογηθήκαμε",
+        "απολογηθήκατε",
+        "απολογήθηκαν"
+      ],
+      "simpleImperative": [
+        "απολογήσου",
+        "απολογηθείτε"
+      ],
+      "contImperative": [
+        "—",
+        "απολογείστε"
+      ],
+      "participle": "απολογούμενος",
+      "aliases": [
+        "απολογιέμαι"
+      ],
+      "review": "Removed rare variants and extraction fragments. Present uses -ούμαι; imperfect uses attested -ιόμουν variants.",
+      "note": "Usually means to defend or justify yourself. For an everyday apology, ζητώ συγγνώμη is the standard expression."
+    },
+    {
+      "word": "εμπιστεύομαι",
+      "meaning": "to trust",
+      "voice": "Passive",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B5%CE%BC%CF%80%CE%B9%CF%83%CF%84%CE%B5%CF%8D%CE%BF%CE%BC%CE%B1%CE%B9#Greek"
+        }
+      ],
+      "present": [
+        "εμπιστεύομαι",
+        "εμπιστεύεσαι",
+        "εμπιστεύεται",
+        "εμπιστευόμαστε",
+        "εμπιστεύεστε",
+        "εμπιστεύονται"
+      ],
+      "dependent": [
+        "εμπιστευτώ",
+        "εμπιστευτείς",
+        "εμπιστευτεί",
+        "εμπιστευτούμε",
+        "εμπιστευτείτε",
+        "εμπιστευτούν"
+      ],
+      "imperfect": [
+        "εμπιστευόμουν",
+        "εμπιστευόσουν",
+        "εμπιστευόταν",
+        "εμπιστευόμασταν",
+        "εμπιστευόσασταν",
+        "εμπιστεύονταν"
+      ],
+      "past": [
+        "εμπιστεύτηκα",
+        "εμπιστεύτηκες",
+        "εμπιστεύτηκε",
+        "εμπιστευτήκαμε",
+        "εμπιστευτήκατε",
+        "εμπιστεύτηκαν"
+      ],
+      "simpleImperative": [
+        "—",
+        "εμπιστευτείτε"
+      ],
+      "contImperative": [
+        "—",
+        "εμπιστεύεστε"
+      ],
+      "participle": "—"
+    },
+    {
+      "word": "αρνούμαι",
+      "meaning": "to refuse, to deny",
+      "voice": "Passive",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B1%CF%81%CE%BD%CE%BF%CF%8D%CE%BC%CE%B1%CE%B9#Greek"
+        }
+      ],
+      "present": [
+        "αρνούμαι",
+        "αρνείσαι",
+        "αρνείται",
+        "αρνούμαστε",
+        "αρνείστε",
+        "αρνούνται"
+      ],
+      "dependent": [
+        "αρνηθώ",
+        "αρνηθείς",
+        "αρνηθεί",
+        "αρνηθούμε",
+        "αρνηθείτε",
+        "αρνηθούν"
+      ],
+      "imperfect": [
+        "αρνιόμουν",
+        "αρνιόσουν",
+        "αρνιόταν",
+        "αρνιόμασταν",
+        "αρνιόσασταν",
+        "αρνιούνταν"
+      ],
+      "past": [
+        "αρνήθηκα",
+        "αρνήθηκες",
+        "αρνήθηκε",
+        "αρνηθήκαμε",
+        "αρνηθήκατε",
+        "αρνήθηκαν"
+      ],
+      "simpleImperative": [
+        "αρνήσου",
+        "αρνηθείτε"
+      ],
+      "contImperative": [
+        "—",
+        "αρνείστε"
+      ],
+      "participle": "αρνούμενος",
+      "aliases": [
+        "αρνιέμαι"
+      ],
+      "review": "Removed rare variants and extraction fragments. Present uses -ούμαι; imperfect uses attested -ιόμουν variants."
+    },
+    {
+      "word": "συμμετέχω",
+      "meaning": "to participate, to take part",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%83%CF%85%CE%BC%CE%BC%CE%B5%CF%84%CE%AD%CF%87%CF%89#Greek"
+        },
+        {
+          "label": "Konstantinos Mantis — paradigm cross-check",
+          "url": "https://latistor.blogspot.com/2025/11/blog-post_6.html"
+        }
+      ],
+      "present": [
+        "συμμετέχω",
+        "συμμετέχεις",
+        "συμμετέχει",
+        "συμμετέχουμε",
+        "συμμετέχετε",
+        "συμμετέχουν"
+      ],
+      "dependent": [
+        "συμμετάσχω",
+        "συμμετάσχεις",
+        "συμμετάσχει",
+        "συμμετάσχουμε",
+        "συμμετάσχετε",
+        "συμμετάσχουν"
+      ],
+      "imperfect": [
+        "συμμετείχα",
+        "συμμετείχες",
+        "συμμετείχε",
+        "συμμετείχαμε",
+        "συμμετείχατε",
+        "συμμετείχαν"
+      ],
+      "past": [
+        "συμμετείχα",
+        "συμμετείχες",
+        "συμμετείχε",
+        "συμμετείχαμε",
+        "συμμετείχατε",
+        "συμμετείχαν"
+      ],
+      "simpleImperative": [
+        "—",
+        "συμμετάσχετε"
+      ],
+      "contImperative": [
+        "συμμέτεχε",
+        "συμμετέχετε"
+      ],
+      "participle": "συμμετέχοντας",
+      "review": "Corrected συμμμετείχε typo. Past plurals and imperatives cross-checked in Konstantinos Mantis’s paradigm."
+    },
+    {
+      "word": "περιγράφω",
+      "meaning": "to describe",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%80%CE%B5%CF%81%CE%B9%CE%B3%CF%81%CE%AC%CF%86%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "περιγράφω",
+        "περιγράφεις",
+        "περιγράφει",
+        "περιγράφουμε",
+        "περιγράφετε",
+        "περιγράφουν"
+      ],
+      "dependent": [
+        "περιγράψω",
+        "περιγράψεις",
+        "περιγράψει",
+        "περιγράψουμε",
+        "περιγράψετε",
+        "περιγράψουν"
+      ],
+      "imperfect": [
+        "περιέγραφα",
+        "περιέγραφες",
+        "περιέγραφε",
+        "περιγράφαμε",
+        "περιγράφατε",
+        "περιέγραφαν"
+      ],
+      "past": [
+        "περιέγραψα",
+        "περιέγραψες",
+        "περιέγραψε",
+        "περιγράψαμε",
+        "περιγράψατε",
+        "περιέγραψαν"
+      ],
+      "simpleImperative": [
+        "περίγραψε",
+        "περιγράψτε"
+      ],
+      "contImperative": [
+        "περίγραφε",
+        "περιγράφετε"
+      ],
+      "participle": "περιγράφοντας"
+    },
+    {
+      "word": "αντέχω",
+      "meaning": "to endure, to withstand",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B1%CE%BD%CF%84%CE%AD%CF%87%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "αντέχω",
+        "αντέχεις",
+        "αντέχει",
+        "αντέχουμε",
+        "αντέχετε",
+        "αντέχουν"
+      ],
+      "dependent": [
+        "αντέξω",
+        "αντέξεις",
+        "αντέξει",
+        "αντέξουμε",
+        "αντέξετε",
+        "αντέξουν"
+      ],
+      "imperfect": [
+        "άντεχα",
+        "άντεχες",
+        "άντεχε",
+        "αντέχαμε",
+        "αντέχατε",
+        "άντεχαν"
+      ],
+      "past": [
+        "άντεξα",
+        "άντεξες",
+        "άντεξε",
+        "αντέξαμε",
+        "αντέξατε",
+        "άντεξαν"
+      ],
+      "simpleImperative": [
+        "άντεξε",
+        "αντέξτε"
+      ],
+      "contImperative": [
+        "άντεχε",
+        "αντέχετε"
+      ],
+      "participle": "αντέχοντας"
+    },
+    {
+      "word": "αγγίζω",
+      "meaning": "to touch",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CE%B1%CE%B3%CE%B3%CE%AF%CE%B6%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "αγγίζω",
+        "αγγίζεις",
+        "αγγίζει",
+        "αγγίζουμε",
+        "αγγίζετε",
+        "αγγίζουν"
+      ],
+      "dependent": [
+        "αγγίξω",
+        "αγγίξεις",
+        "αγγίξει",
+        "αγγίξουμε",
+        "αγγίξετε",
+        "αγγίξουν"
+      ],
+      "imperfect": [
+        "άγγιζα",
+        "άγγιζες",
+        "άγγιζε",
+        "αγγίζαμε",
+        "αγγίζατε",
+        "άγγιζαν"
+      ],
+      "past": [
+        "άγγιξα",
+        "άγγιξες",
+        "άγγιξε",
+        "αγγίξαμε",
+        "αγγίξατε",
+        "άγγιξαν"
+      ],
+      "simpleImperative": [
+        "άγγιξε",
+        "αγγίξτε"
+      ],
+      "contImperative": [
+        "άγγιζε",
+        "αγγίζετε"
+      ],
+      "participle": "αγγίζοντας"
+    },
+    {
+      "word": "προσέχω",
+      "meaning": "to pay attention, to take care",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%80%CF%81%CE%BF%CF%83%CE%AD%CF%87%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "προσέχω",
+        "προσέχεις",
+        "προσέχει",
+        "προσέχουμε",
+        "προσέχετε",
+        "προσέχουν"
+      ],
+      "dependent": [
+        "προσέξω",
+        "προσέξεις",
+        "προσέξει",
+        "προσέξουμε",
+        "προσέξετε",
+        "προσέξουν"
+      ],
+      "imperfect": [
+        "πρόσεχα",
+        "πρόσεχες",
+        "πρόσεχε",
+        "προσέχαμε",
+        "προσέχατε",
+        "πρόσεχαν"
+      ],
+      "past": [
+        "πρόσεξα",
+        "πρόσεξες",
+        "πρόσεξε",
+        "προσέξαμε",
+        "προσέξατε",
+        "πρόσεξαν"
+      ],
+      "simpleImperative": [
+        "πρόσεξε",
+        "προσέξτε"
+      ],
+      "contImperative": [
+        "πρόσεχε",
+        "προσέχετε"
+      ],
+      "participle": "προσέχοντας"
+    },
+    {
+      "word": "σπρώχνω",
+      "meaning": "to push",
+      "voice": "Active",
+      "sources": [
+        {
+          "label": "Wiktionary contributors",
+          "url": "https://en.wiktionary.org/wiki/%CF%83%CF%80%CF%81%CF%8E%CF%87%CE%BD%CF%89#Greek"
+        }
+      ],
+      "present": [
+        "σπρώχνω",
+        "σπρώχνεις",
+        "σπρώχνει",
+        "σπρώχνουμε",
+        "σπρώχνετε",
+        "σπρώχνουν"
+      ],
+      "dependent": [
+        "σπρώξω",
+        "σπρώξεις",
+        "σπρώξει",
+        "σπρώξουμε",
+        "σπρώξετε",
+        "σπρώξουν"
+      ],
+      "imperfect": [
+        "έσπρωχνα",
+        "έσπρωχνες",
+        "έσπρωχνε",
+        "σπρώχναμε",
+        "σπρώχνατε",
+        "έσπρωχναν"
+      ],
+      "past": [
+        "έσπρωξα",
+        "έσπρωξες",
+        "έσπρωξε",
+        "σπρώξαμε",
+        "σπρώξατε",
+        "έσπρωξαν"
+      ],
+      "simpleImperative": [
+        "σπρώξε",
+        "σπρώξτε"
+      ],
+      "contImperative": [
+        "σπρώχνε",
+        "σπρώχνετε"
+      ],
+      "participle": "σπρώχνοντας"
+    }
+  ]
+}

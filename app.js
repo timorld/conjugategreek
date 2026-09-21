@@ -214,9 +214,12 @@ function buildConjugatedFormsMap() {
       addFormToMap(altForm, baseVerb);
     }
     
+    // Search aliases are metadata, not extra dictionary entries.
+    (verbData._aliases || []).forEach(alias => addFormToMap(alias, baseVerb));
+
     // Loop through all tenses
     for (const tense in verbData) {
-      if (tense === 'meaning' || tense === 'voice') continue;
+      if (tense === 'meaning' || tense === 'voice' || tense === 'page' || tense.startsWith('_')) continue;
       
       const tenseData = verbData[tense];
       
@@ -245,6 +248,7 @@ function buildConjugatedFormsMap() {
 
 // Helper function to add a conjugated form with multiple variations
 function addFormToMap(form, baseVerb) {
+  if (!form || /^[—–-]+$/.test(form.trim())) return;
   const formLower = form.toLowerCase();
   const formNoAccents = removeGreekAccents(formLower);
   const formLatin = greekToLatin(form);
@@ -830,6 +834,13 @@ function showVerb(verb) {
   header.innerHTML = headerHTML;
   result.appendChild(header);
 
+  if (data._note) {
+    const note = document.createElement("p");
+    note.className = "verb-note";
+    note.textContent = data._note;
+    result.appendChild(note);
+  }
+
   // Container for default tenses
   const defaultContainer = document.createElement("div");
   defaultContainer.className = "tenses-container default-tenses";
@@ -912,6 +923,32 @@ function showVerb(verb) {
     });
     
     result.appendChild(toggleButton);
+  }
+
+  if (data._sources && data._sources.length) {
+    const sources = document.createElement("details");
+    sources.className = "verb-sources";
+    const summary = document.createElement("summary");
+    summary.textContent = "Sources and attribution";
+    sources.appendChild(summary);
+    const credits = document.createElement("p");
+    credits.textContent = "Conjugations adapted from Wiktionary contributors via Kaikki, with additional checks where listed. Selected forms and compound tenses have been adapted for this app.";
+    sources.appendChild(credits);
+    data._sources.forEach(source => {
+      const link = document.createElement("a");
+      link.href = source.url;
+      link.textContent = source.label;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      sources.appendChild(link);
+    });
+    const license = document.createElement("a");
+    license.href = "https://creativecommons.org/licenses/by-sa/4.0/";
+    license.textContent = "Adapted verb data: CC BY-SA 4.0";
+    license.target = "_blank";
+    license.rel = "noopener noreferrer";
+    sources.appendChild(license);
+    result.appendChild(sources);
   }
 }
 

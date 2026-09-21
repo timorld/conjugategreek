@@ -1753,3 +1753,24 @@ tr.imperative-third-person {
     min-width: 160px;
   }
 }
+
+/* Usage notes and attribution for sourced verb additions. */
+.verb-note {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 1.5rem;
+}
+.verb-sources {
+  margin: 1.5rem 0;
+  color: #555;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.verb-sources summary { cursor: pointer; }
+.verb-sources a {
+  display: block;
+  color: #4f5fb5;
+  margin: 0.4rem 0;
+  overflow-wrap: anywhere;
+}
