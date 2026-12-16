@@ -711,6 +711,18 @@ table.tense-imperative td:nth-child(3) {
   font-weight: 500;
 }
 
+@media (max-width: 520px) {
+  .tenses-container td {
+    padding-inline: 0.3rem;
+    overflow-wrap: anywhere;
+  }
+
+  table.tense-imperative td {
+    width: auto;
+    font-size: 0.85rem;
+  }
+}
+
 /* Special Form Tables (Participle, Infinitive) */
 table.special-form {
   background: #fafafa;

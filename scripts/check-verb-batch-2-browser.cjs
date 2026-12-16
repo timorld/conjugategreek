@@ -7,7 +7,7 @@ const {batch}=require('./verb-batch-2.cjs');
   const page=await browser.newPage({viewport:{width:1280,height:900}});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
-  assert.equal(await page.evaluate(()=>Object.keys(verbs).length),839);
+  assert.equal(await page.evaluate(()=>Object.keys(verbs).length),857);
   async function search(query,expected){
    await page.locator('#verbInput').fill(query);
    await page.locator('#verbInput').press('Enter');
@@ -33,7 +33,7 @@ const {batch}=require('./verb-batch-2.cjs');
    polluted:Object.keys(conjugatedFormsMap).filter(k=>k.startsWith('https:')||k==='cc by-sa 4.0'||k==='2026-09-21-2'||k==='—'),
    listed:verbList.length
   }));
-  assert.deepEqual(indexing.polluted,[]);assert.equal(indexing.listed,839);
+  assert.deepEqual(indexing.polluted,[]);assert.equal(indexing.listed,857);
   // Check navigation data directly through the actual UI renderers.
   await page.locator('[data-page="alphabetical"]').click();
   assert((await page.locator('#alphabetical-list').textContent()).includes('ξαφνιάζομαι'));

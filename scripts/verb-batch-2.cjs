@@ -124,13 +124,14 @@ function run(write) {
   const installed = batch.verbs.filter(row => db[row.word]);
   assert(installed.length === 0 || installed.length === batch.verbs.length, 'Partial batch detected; refusing to overwrite');
   const previous = Object.fromEntries(Object.entries(db).filter(([word]) => !additions[word]));
-  assert.equal(Object.keys(previous).length, batch.baseline.count, 'Baseline count changed');
-  assert.equal(sha(JSON.stringify(previous)), batch.baseline.entriesSha256, 'Pre-existing entries changed');
   const existingAliases = new Set(Object.values(previous).flatMap(v => v._aliases || []));
   for (const row of batch.verbs) assert(!existingAliases.has(row.word), row.word + ' already covered as alias');
   if (installed.length) {
     for (const [word, entry] of Object.entries(additions)) assert.equal(JSON.stringify(db[word]), JSON.stringify(entry), word + ': installed entry differs');
   } else {
+    // The historical baseline applies only before the first import.
+    assert.equal(Object.keys(previous).length, batch.baseline.count, 'Baseline count changed');
+    assert.equal(sha(JSON.stringify(previous)), batch.baseline.entriesSha256, 'Pre-existing entries changed');
     assert(write, 'Batch passes source checks but is not installed; use --write');
     const body = JSON.stringify(additions, null, 2).slice(1, -1).trimEnd();
     let after = before.replace(/\s*\}\s*;\s*$/, ',' + body + '\n};\n');
@@ -140,9 +141,7 @@ function run(write) {
     for (const [word, entry] of Object.entries(db)) assert.equal(JSON.stringify(result[word]), JSON.stringify(entry), word + ': overwritten');
     fs.writeFileSync(dbPath, after);
   }
-  console.log('PASS: ' + batch.count + ' entries; ' + batch.count * 24 +
-    ' core cells corroborated by grammatical person/tense; sourced imperatives/participles; original ' +
-    batch.baseline.count + ' entries unchanged. Total: ' + (batch.baseline.count + batch.count));
+  console.log('PASS: ' + batch.count + ' verified entries. Total: ' + (Object.keys(previous).length + batch.count));
 }
 module.exports = {batch, evidence, validateRow, build, checkBatch, run};
 if (require.main === module) run(process.argv.includes('--write'));

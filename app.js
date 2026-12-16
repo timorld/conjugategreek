@@ -931,9 +931,11 @@ function showVerb(verb) {
     const summary = document.createElement("summary");
     summary.textContent = "Sources and attribution";
     sources.appendChild(summary);
-    const credits = document.createElement("p");
-    credits.textContent = "Conjugations adapted from Wiktionary contributors via Kaikki, with additional checks where listed. Selected forms and compound tenses have been adapted for this app.";
-    sources.appendChild(credits);
+    if (data._license) {
+      const credits = document.createElement("p");
+      credits.textContent = "Conjugations adapted from Wiktionary contributors via Kaikki, with additional checks where listed. Selected forms and compound tenses have been adapted for this app.";
+      sources.appendChild(credits);
+    }
     data._sources.forEach(source => {
       const link = document.createElement("a");
       link.href = source.url;
@@ -942,12 +944,14 @@ function showVerb(verb) {
       link.rel = "noopener noreferrer";
       sources.appendChild(link);
     });
-    const license = document.createElement("a");
-    license.href = "https://creativecommons.org/licenses/by-sa/4.0/";
-    license.textContent = "Adapted verb data: CC BY-SA 4.0";
-    license.target = "_blank";
-    license.rel = "noopener noreferrer";
-    sources.appendChild(license);
+    if (data._license) {
+      const license = document.createElement("a");
+      license.href = "https://creativecommons.org/licenses/by-sa/4.0/";
+      license.textContent = "Adapted verb data: CC BY-SA 4.0";
+      license.target = "_blank";
+      license.rel = "noopener noreferrer";
+      sources.appendChild(license);
+    }
     result.appendChild(sources);
   }
 }
