@@ -461,7 +461,7 @@ button,select{font-family:inherit;cursor:pointer}
  :root{--rail:0px;--top:calc(12px + env(safe-area-inset-top));--edge:max(14px,env(safe-area-inset-left))}
  .main-content{padding:0 max(14px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) var(--edge)}
  #railToggle,#closeMenu{display:grid;place-items:center;background:var(--ink);color:white;border:0;width:46px;height:46px;border-radius:14px}
- #railToggle{position:fixed;top:var(--top);left:var(--edge);z-index:180}
+ #railToggle{background:#ffda74;color:var(--ink);position:fixed;top:var(--top);left:var(--edge);z-index:180}
  #railToggle svg,#closeMenu svg{width:22px;height:22px}
  #sidebar{display:none;inset:0 auto 0 0;width:min(292px,86vw);height:100dvh;margin:0;padding:var(--top) 14px calc(14px + env(safe-area-inset-bottom)) var(--edge);border-radius:0 24px 24px 0;z-index:210}
  #sidebar.expanded{display:flex}
@@ -570,7 +570,8 @@ button,select{font-family:inherit;cursor:pointer}
 :focus-visible,#verbInput:focus,.collection-bar input:focus{outline:2px solid var(--blue);outline-offset:2px}
 #sidebarHeader:hover h2,#sidebar .nav-links a:hover svg{color:var(--pop)}
 #sidebar .suggestion-button:hover{box-shadow:none}
-#railToggle:hover,#closeMenu:hover,#btnFlip:hover,#result .more-forms:hover,
+#railToggle:hover{background:#ffcf4d}
+#closeMenu:hover,#btnFlip:hover,#result .more-forms:hover,
 .completion-retry:hover,.completion-restart:hover{background:#194895;color:white;box-shadow:none}
 .irregular-verb-btn:hover,.unit summary:hover,#result caption button:hover,
 #result .matrix tbody tr:hover>*,#result tr:hover td,.suggestion:hover{background:var(--hover)}
@@ -594,3 +595,7 @@ button,a,summary{-webkit-tap-highlight-color:transparent}
 @media(prefers-reduced-motion:reduce){
   .flashcard,.flashcard-inner{transition:none}
 }
+
+a.irregular-verb-btn,a.verb-card,a.essential-card{text-decoration:none}
+a.verb-card{display:block;color:inherit}
+a.essential-card{color:inherit}

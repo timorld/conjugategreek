@@ -1,7 +1,11 @@
 const baseNavigate = navigateTo;
 navigateTo = function(page, saveHistory = true) {
   baseNavigate(page, saveHistory);
-  if (saveHistory) window.scrollTo(0,0);
+  if (saveHistory) {
+    window.scrollTo(0,0);
+    const word = page==='search' ? result.querySelector('.verb-header')?.dataset.word : undefined;
+    siteNavigation.visit(page,word);
+  }
   for (const link of sidebar.querySelectorAll('[data-page]')) {
     if (link.dataset.page === page) link.setAttribute('aria-current','page');
     else link.removeAttribute('aria-current');
@@ -25,12 +29,12 @@ renderAlphabeticalList = function() {
     section.id = 'letter-'+letter;
     section.innerHTML = '<div class="letter-header"><b>'+letter+'</b><small>'+words.length+' verbs</small></div><div class="verb-grid"></div>';
     for (const word of words) {
-      const card = document.createElement('button');
+      const card = document.createElement('a');
       card.className = 'verb-card';
       card.innerHTML = '<div class="verb-name"></div><div class="verb-meaning"></div>';
       card.firstChild.textContent = getVerbDisplayName(word);
       card.lastChild.textContent = verbs[word].meaning;
-      card.onclick = () => selectVerb(word);
+      siteNavigation.link(card,word);
       section.lastChild.append(card);
     }
     list.append(section);
@@ -67,8 +71,12 @@ renderEssentialList = function() {
     picker.add(new Option(title.textContent,section.id));
   });
   for (const card of list.querySelectorAll('.essential-card')) {
-    card.tabIndex = 0;
-    card.setAttribute('role','button');
+    const word = card.querySelector('.verb-name').textContent.split(' / ')[0];
+    const anchor = document.createElement('a');
+    anchor.className = card.className;
+    anchor.append(...card.childNodes);
+    siteNavigation.link(anchor,word);
+    card.replaceWith(anchor);
   }
 };
 
@@ -131,8 +139,10 @@ const renderVerb = showVerb;
 showVerb = function(word) {
   renderVerb(word);
   result.classList.remove('extended');
-  if (!verbs[word]) return;
+  if (!verbs[word]) { siteNavigation.visit('search'); return; }
+  siteNavigation.visit('search',word);
   const header = result.querySelector('.verb-header');
+  header.dataset.word=word;
   const title = header.querySelector('h2');
   const alternate = alternativeVerbForms[word];
   title.textContent = word;
@@ -262,7 +272,7 @@ renderAlphabeticalList = function(){
   list.append(empty);
   const groups = [...list.querySelectorAll('section')].map((section,i)=>({
     section, option:picker.options[i+1],
-    rows:[...section.querySelectorAll('button')].map(button=>{
+    rows:[...section.querySelectorAll('.verb-card')].map(button=>{
       const name=button.firstChild.textContent.split(' / ')[0];
       const terms=[button.firstChild.textContent,button.lastChild.textContent,...(verbs[name]._aliases||[])];
       return {button,name,terms:normalizeTerm(terms.join(' '))};
@@ -507,7 +517,7 @@ showVerb=function(word){
  const common=document.createElement('button');
  common.textContent='Common verbs';
  common.className='common-link';
- common.onclick=()=>{input.value='';suggestions.replaceChildren();result.replaceChildren();hideBackButton();window.scrollTo(0,0)};
+ common.onclick=()=>{input.value='';suggestions.replaceChildren();result.replaceChildren();siteNavigation.visit('search');hideBackButton();window.scrollTo(0,0)};
  header.querySelector('.toolbar').prepend(common);
 };
 document.addEventListener('DOMContentLoaded',()=>{

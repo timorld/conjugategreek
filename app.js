@@ -415,6 +415,7 @@ function setupSidebarHeader() {
 function setupNavigation() {
   document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button) return;
       e.preventDefault();
       const page = link.dataset.page;
       navigateTo(page);
@@ -467,6 +468,7 @@ function goBack() {
   
   const previousState = navigationHistory.pop();
   navigateTo(previousState.page, false);
+  if (typeof siteNavigation !== "undefined") siteNavigation.visit(previousState.page,undefined,true);
   
   // Clear search input and result
   input.value = '';
