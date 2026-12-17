@@ -14,7 +14,14 @@ const origin=process.env.SITE_URL || 'http://127.0.0.1:8765';
    assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://www.conjugategreek.com'+path);
    assert.equal(await page.title(),await page.locator('meta[property="og:title"]').getAttribute('content'));
  };
+ // A returning visitor may have cached the pre-Learn script at the bare URL.
+ await page.route('**/app.js', route=>route.abort());
  await page.goto(origin+'/');
+ await page.click('.learn-link');
+ await check('/learn/');
+ assert.equal(await page.locator('.lesson').count(),5);
+ await page.click('[data-page=search]');
+ await check('/');
  await page.click('.irregular-verb-btn');
  await check('/verbs/meno/');
  await page.reload();

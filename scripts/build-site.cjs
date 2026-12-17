@@ -1,5 +1,6 @@
 // Run from any directory with Node 18+. index.html is the shared app shell.
 const fs = require('node:fs');
+const {createHash} = require('node:crypto');
 const path = require('node:path');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
@@ -115,14 +116,25 @@ function render(page){
   }
   return html;
 }
+// Old app.js intercepted every sidebar link, including links added in newer HTML.
+// Keep script URLs in sync with their contents across all generated entry points.
+const versions = new Map();
+function versionScripts(html) {
+  return html.replace(/((?:<script src|<link rel="preload" as="script" href)="(?:\.\.\/)*)([\w-]+\.js)(?:\?v=[a-f0-9]+)?"/g, (_,prefix,file)=>{
+    if (!versions.has(file)) {
+      versions.set(file,createHash('sha256').update(read(file)).digest('hex').slice(0,12));
+    }
+    return prefix+file+'?v='+versions.get(file)+'"';
+  });
+}
 const oldMap=read('sitemap.xml');
 const dates=new Map([...oldMap.matchAll(/<loc>(.*?)<\/loc>\s*<lastmod>(.*?)<\/lastmod>/g)].map(m=>[m[1],m[2]]));
 const today=new Date().toISOString().slice(0,10);
 const entries=[];
 for(const page of pages){
   const file=page.path+'index.html';
-  const html=render(page);
-  const same=fs.existsSync(path.join(root,file)) && read(file)===html;
+  const html=versionScripts(render(page));
+  const same=fs.existsSync(path.join(root,file)) && versionScripts(read(file))===html;
   write(file,html);
   const date=same && dates.get(page.url) || today;
   entries.push('  <url><loc>'+page.url+'</loc><lastmod>'+date+'</lastmod></url>');
