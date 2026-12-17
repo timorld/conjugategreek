@@ -12,7 +12,9 @@ const domain='https://'+read('CNAME').trim()+'/';
 assert(read('robots.txt').includes('Sitemap: '+domain+'sitemap.xml'));
 const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 const pages=new Set(urls);
-assert.equal(pages.size,Object.keys(source).length+4);
+const guides=require('./guides.cjs')(source,w=>w);
+assert.equal(pages.size,Object.keys(source).length+5+guides.length);
+for(const guide of guides) assert(pages.has(domain+'learn/'+guide.slug+'/'));
 assert.equal(pages.size,urls.length);
 const seen=new Set(),titles=new Set(),linked=new Set(),assets=new Set();
 for(const url of urls){

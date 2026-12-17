@@ -209,35 +209,6 @@ document.addEventListener('DOMContentLoaded',()=>{
 });
 
 
-(()=>{
- const rail=document.querySelector('#sidebar'), toggle=document.querySelector('#railToggle');
- const close=document.querySelector('#closeMenu');
- const main=document.querySelector('main');
- function expand(open,restore=true){
-   rail.classList.toggle('expanded',open);
-   toggle.setAttribute('aria-expanded',String(open));
-   main.inert=toggle.inert=open;
-   if(open) close.focus({preventScroll:true});
-   else if(restore) toggle.focus({preventScroll:true});
- }
- toggle.onclick=()=>expand(true);
- close.onclick=document.querySelector('#railShade').onclick=()=>expand(false);
- rail.addEventListener('click',e=>{
-   if(rail.classList.contains('expanded') && e.target.closest('a,#sidebarHeader'))expand(false);
- },true);
- document.addEventListener('keydown',e=>{
-   if(!rail.classList.contains('expanded'))return;
-   if(e.key==='Escape')expand(false);
-   if(e.key==='Tab'){
-     const first=document.querySelector('#sidebarHeader'),last=rail.querySelector('.suggestion-button');
-     if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus()}
-     if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus()}
-   }
- });
- matchMedia('(width < 730px)').addEventListener('change',()=>expand(false,false));
-})();
-
-
 const sets = ['The basics','Thoughts & feelings','Actions & movement','Everyday life','Choices & activities'];
 const glyphs = {
   star:'M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-3-5.5 3 1-6.2L3 9.6l6.2-.9Z',

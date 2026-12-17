@@ -19,6 +19,17 @@ const {verbs,greekToLatin,essentialVerbs,getVerbDisplayName,defaultTenseOrder,ad
 const site = createSite(verbs,greekToLatin);
 const words = Object.keys(verbs).sort((a,b)=>a.localeCompare(b,'el'));
 const pages = [...Object.keys(site.sections).map(key=>site.page(key)),...words.map(w=>site.page('search',w))];
+const guides = require('./guides.cjs')(verbs,w=>site.page('search',w).path);
+const renderLearn = require('./learn.cjs');
+const learnPages = [
+  {title:'Learn Modern Greek Verbs',description:'Explore Modern Greek verbs with short guides, examples, conjugation tables and practice questions.'},
+  ...guides
+];
+for(const guide of learnPages){
+  const route=guide.slug?'learn/'+guide.slug+'/':'learn/';
+  pages.push({section:'learn',guide,path:route,url:site.domain+route,
+    title:guide.title+' | Conjugate Greek',description:guide.description});
+}
 const paths = new Set(pages.map(page=>page.path));
 assert.equal(paths.size,pages.length,'Duplicate URLs. Add an explicit stable slug in seo.js.');
 for(const route of paths) assert.match(route,/^(?:[a-z0-9-]+\/)*$/);
@@ -87,6 +98,7 @@ function render(page){
     html=html.replace(/  <!-- Structured Data[\s\S]*?(?=  <link rel="preload")/,
       '  <script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>\n');
   }
+  if(section==='learn') return renderLearn(html,page,guides,prefix);
   if(word){
     html=html.replace('<div id="result"></div>',()=>'<div id="result">'+tables(word)+'</div>');
   } else if(section!=='search'){

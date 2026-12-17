@@ -75,6 +75,25 @@ const origin=process.env.SITE_URL || 'http://127.0.0.1:8765';
  await page.click('#railToggle');
  await page.click('[data-page=alphabetical]');
  await check('/verbs/');
+ await page.click('#railToggle');
+ await page.click('.learn-link');
+ await check('/learn/');
+ const lessons=await page.locator('.lesson').evaluateAll(as=>as.map(a=>a.href));
+ assert.equal(lessons.length,5);
+ for(const url of lessons){
+   await page.goto(url);
+   await check(new URL(url).pathname);
+   await page.click('.exercise summary');
+   assert(await page.isVisible('.exercise [lang]'));
+   await page.click('.references summary');
+   assert(await page.locator('.references a').count()>=2);
+   for(const width of [320,390,768,1280]){
+     await page.setViewportSize({width,height:844});
+     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width);
+   }
+ }
+ await page.click('.reading a[lang=el]');
+ await check('/verbs/grafo/');
  const plain=await browser.newPage({javaScriptEnabled:false,viewport:{width:390,height:844}});
  await plain.goto(origin+'/verbs/');
  assert.equal(await plain.locator('#alphabetical-list a').count(),857);

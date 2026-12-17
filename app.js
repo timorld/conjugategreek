@@ -413,7 +413,7 @@ function setupSidebarHeader() {
 
 // Setup navigation
 function setupNavigation() {
-  document.querySelectorAll('.nav-links a').forEach(link => {
+  document.querySelectorAll('.nav-links a[data-page]').forEach(link => {
     link.addEventListener('click', (e) => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button) return;
       e.preventDefault();
