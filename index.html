@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Conjugate Greek Verbs Online - Free Greek Verb Conjugator with 600+ Verbs</title>
   <meta name="description" content="Free online Greek verb conjugator with 600+ verbs in 15 tenses. Search and conjugate Greek verbs instantly. Learn essential Greek verbs with complete conjugation tables, flashcards, and interactive practice." />
   <meta name="keywords" content="greek verb conjugator, conjugate greek verbs, greek verbs, greek conjugation, greek tenses, learn greek verbs, greek grammar, aorist, imperative, greek verb chart, greek language learning" />
@@ -36,16 +36,10 @@
   <meta name="twitter:creator" content="@conjugategreek" />
   <meta name="twitter:site" content="@conjugategreek" />
   
-  <!-- Favicons for different browsers and devices -->
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="icon" type="image/png" sizes="192x192" href="Icon/app_icon.png">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="apple-touch-icon" href="Icon/app_icon.png">
-  <link rel="shortcut icon" href="favicon.ico">
-  
-  <!-- Apple Touch Icons for iOS -->
-  <link rel="apple-touch-icon" href="Icon/app_icon.png">
-  
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=ocean">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg?v=ocean">
+  <link rel="apple-touch-icon" sizes="180x180" href="Icon/app_icon.png?v=ocean">
+
   <!-- Structured Data / Schema.org -->
   <script type="application/ld+json">
   {
@@ -108,6 +102,8 @@
   </script>
   
   <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#eff6fc">
+  <link rel="stylesheet" href="ocean.css">
 </head>
 <body>
   <!-- Loading Indicator -->
@@ -127,72 +123,47 @@
   </button>
   
   <!-- Side Navigation -->
-  <nav class="sidebar" id="sidebar">
-    <div class="sidebar-header" id="sidebarHeader">
-      <h2>Conjugate Greek</h2>
+  <button id="railToggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h12M3 18h18"/></svg></button><nav class="sidebar" id="sidebar" aria-label="Main navigation">
+    <div class="sidebar-header" id="sidebarHeader" role="button" tabindex="0" aria-label="Conjugate Greek home">
+      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="14" fill="#ffda74"/><path d="M11 25V17m7 13V12m7 15V15m7 8v-4" stroke="#152e50" stroke-width="4" fill="none" stroke-linecap="round"/></svg><h2>Conjugate<br>Greek</h2>
       <span>Ελληνικά Ρήματα</span>
     </div>
-    <ul class="nav-links">
-      <li><a href="#" data-page="search" class="active">
+    <button id="closeMenu" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+    <ul class="nav-links" id="railLinks">
+      <li><a href="#" data-page="search" title="Search" class="active">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="11" cy="11" r="8"></circle>
           <path d="m21 21-4.35-4.35"></path>
         </svg>
-        Search Verbs
+        <span>Search</span>
       </a></li>
-      <li><a href="#" data-page="alphabetical">
+      <li><a href="#" data-page="alphabetical" title="All verbs">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
         </svg>
-        All Verbs A-Z
+        <span>All verbs</span>
       </a></li>
-      <li><a href="#" data-page="essential">
+      <li><a href="#" data-page="essential" title="Essentials">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
         </svg>
-        100 Essential Verbs
+        <span>Essentials</span>
       </a></li>
-      <li><a href="#" data-page="flashcards">
+      <li><a href="#" data-page="flashcards" title="Flashcards">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <rect x="2" y="6" width="20" height="12" rx="2"></rect>
           <path d="M12 12h.01"></path>
           <path d="M17 12h.01"></path>
           <path d="M7 12h.01"></path>
         </svg>
-        Flash Cards
+        <span>Flashcards</span>
       </a></li>
     </ul>
     
-    <!-- 
-    ==========================================
-    TEMPORARILY HIDDEN: Buy Me a Coffee Button
-    ==========================================
-    This button is hidden until legal business setup is complete.
-    To restore: Simply uncomment this entire section.
-    ==========================================
     
     <div class="sidebar-footer">
-      <a href="https://buymeacoffee.com/timor" target="_blank" rel="noopener noreferrer" class="coffee-button">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
-          <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
-          <line x1="6" y1="1" x2="6" y2="4"></line>
-          <line x1="10" y1="1" x2="10" y2="4"></line>
-          <line x1="14" y1="1" x2="14" y2="4"></line>
-        </svg>
-        <span>Buy Me a Coffee</span>
-      </a>
-    </div>
-    
-    ==========================================
-    END OF TEMPORARILY HIDDEN SECTION
-    ==========================================
-    -->
-    
-    <!-- Suggestion Box Button -->
-    <div class="sidebar-footer">
-      <a href="mailto:conjugategreek@gmail.com?subject=Suggestion for ConjugateGreek.com" class="suggestion-button">
+      <a href="mailto:conjugategreek@gmail.com?subject=Suggestion for ConjugateGreek.com" class="suggestion-button" title="Contact">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
           <line x1="9" y1="10" x2="15" y2="10"></line>
@@ -201,22 +172,22 @@
         <span>Contact</span>
       </a>
     </div>
-  </nav>
+  </nav><div id="railShade" aria-hidden="true"></div>
 
   <!-- Main Content -->
   <main class="main-content">
     <!-- Search Page -->
     <div class="page active" id="page-search">
       <div class="container">
-        <h1>Greek Verb Conjugator</h1>
-        <p class="subtitle">Type a Greek verb to see its conjugations</p>
-        
-        <div class="search-container">
-          <div class="input-wrapper">
+        <div class="hero"><h1>Find a <span>Greek verb</span></h1><div class="search-container">
+          <div class="input-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
           <input
-            id="verbInput"
-            type="text"
-            placeholder="π.χ. είμαι, έχω, κάνω, πάω..."
+            id="verbInput" aria-label="Search in Greek or English"
+            type="search"
+            placeholder="Search in Greek or English"
             autocomplete="off"
             lang="el"
           />
@@ -281,6 +252,7 @@
           <div id="suggestions"></div>
         </div>
 
+        <button type="button" id="shuffle" aria-label="Random verb" title="Random verb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-4m4-5q2-3 4-3h3m-3-3 3 3-3 3"/></svg><span>Random</span></button></div>
         <!-- Clear Results Button (appears when results are shown) -->
         <div id="clear-section" class="clear-section" style="display: none;">
           <button id="clearButton" class="clear-button">
@@ -296,7 +268,7 @@
         
         <!-- Irregular Verbs Section -->
         <div id="irregular-verbs-section" class="irregular-verbs-section">
-          <h3 class="irregular-verbs-title">Common Verbs with Irregular Conjugations</h3>
+          <h3 class="irregular-verbs-title">Common verbs</h3>
           <div class="irregular-verbs-grid">
             <button class="irregular-verb-btn" onclick="selectVerb('μένω')">μένω</button>
             <button class="irregular-verb-btn" onclick="selectVerb('στέλνω')">στέλνω</button>
@@ -337,8 +309,8 @@
     <!-- Alphabetical List Page -->
     <div class="page" id="page-alphabetical">
       <div class="container wide">
-        <h1>All Verbs A-Z</h1>
-        <p class="subtitle">Complete alphabetical list of available verbs</p>
+        <h1>All <span>verbs</span></h1>
+        <p class="subtitle">Browse <b id="total"></b> Greek verbs from Α to Ω.</p>
         <div id="alphabetical-list"></div>
       </div>
     </div>
@@ -346,8 +318,8 @@
     <!-- Essential Verbs Page -->
     <div class="page" id="page-essential">
       <div class="container wide">
-        <h1>100 Essential Greek Verbs</h1>
-        <p class="subtitle">The most important verbs to learn in Greek</p>
+        <h1>Essential <span>verbs</span></h1>
+        <p class="subtitle">100 everyday verbs, grouped by topic.</p>
         <div id="essential-list"></div>
       </div>
     </div>
@@ -355,14 +327,14 @@
     <!-- Flash Cards Page -->
     <div class="page" id="page-flashcards">
       <div class="container flashcard-container">
-        <h1>Flash Cards</h1>
-        <p class="subtitle">Practice 20 random verbs</p>
+        <h1>Flash<span>cards</span></h1>
+        <p class="subtitle">Practice Greek in sets of 20.</p>
         
         <div class="flashcard-options">
           <label class="toggle-label">
             <input type="checkbox" id="essentialToggle" class="toggle-checkbox">
             <span class="toggle-switch"></span>
-            <span class="toggle-text">100 Essential Verbs Only</span>
+            <span class="toggle-text">Essentials only</span>
           </label>
         </div>
         
@@ -404,19 +376,20 @@
           <div class="progress-bar" id="progressBar"></div>
         </div>
         
-        <button class="fc-restart" id="btnRestart">
+        <button class="fc-restart" id="btnRestart" aria-label="New deck" title="New deck">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="23 4 23 10 17 10"></polyline>
             <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
           </svg>
-          New 20 Cards
+          New deck
         </button>
       </div>
     </div>
+  <footer class="mobile-contact"><a href="mailto:conjugategreek@gmail.com?subject=Suggestion%20for%20ConjugateGreek.com">Contact</a></footer>
   </main>
 
-  <!-- New consolidated database with 599 verbs and 15 tenses -->
   <script src="verbs-new-database.js"></script>
   <script src="app.js"></script>
+  <script src="ocean.js"></script>
 </body>
 </html>
